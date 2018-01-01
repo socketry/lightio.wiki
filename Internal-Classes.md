@@ -1,6 +1,6 @@
 ## Core classes and modules
 
-See [documentation](http://www.rubydoc.info/gems/lightio/frames)
+See [documentation](http://www.rubydoc.info/github/socketry/lightio/master)
 
 ### LightIO::Beam
 
