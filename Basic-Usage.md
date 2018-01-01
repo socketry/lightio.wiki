@@ -1,7 +1,7 @@
 LightIO is all about **Concurrency** and **IO**.
 
 
-Use [LightIO::Beam](http://www.rubydoc.info/gems/lightio/LightIO/Core/Beam) to write concurrency code.
+Use [LightIO::Beam](http://www.rubydoc.info/github/socketry/lightio/master/LightIO/Core/Beam) to write concurrency code.
 
 ``` ruby
 result = []
@@ -31,7 +31,7 @@ end
 
 Cause beam is not a "real" thread, it will **blocking all beams** if you do a system IO blocking operation. 
 
-LightIO provide **IO related** classes/modules under [LightIO](http://www.rubydoc.info/gems/lightio/LightIO/Library)  namespace, those modules implemented the same stdlib API(some of them just wrap the stdlib class), use those modules can trigger Beam control-flow transfer, you must use those libraries to instead stdlib to avoid whole beams blocking.
+LightIO provide **IO related** classes/modules under [LightIO](http://www.rubydoc.info/github/socketry/lightio/master/LightIO/Library)  namespace, those modules implemented the same stdlib API(some of them just wrap the stdlib class), use those modules can trigger Beam control-flow transfer, you must use those libraries to instead stdlib to avoid whole beams blocking.
 
 ``` ruby
 # example: use LightIO::Queue to pass messages between beams
