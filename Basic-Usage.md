@@ -1,3 +1,4 @@
+## Usage
 LightIO is all about **Concurrency** and **IO**.
 
 
@@ -43,4 +44,15 @@ b2.join
 puts b1.value, b2.value
 # it will blocking forever if use ::Queue
 # <LightIO::Library::Queue:0x007f818387ef18>
+```
+## Choose Backend
+
+Cause LightIO use nio4r to provide IO loop, and nio4r support multi backends, LightIO allow user use env variable to choose one.
+
+`export LIGHTIO_BACKEND=epoll`
+
+``` ruby
+# print current backend
+puts "available: #{NIO::Selector.backends}"
+puts "using: #{LightIO::IOloop.current.backend}"
 ```
