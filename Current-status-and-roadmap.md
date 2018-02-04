@@ -5,6 +5,6 @@
 5. [x] Patch Sinatra app
 6. [x] Patch Puma
 7. [x] Patch Rails app
-8. [] Performance benchmark
+8. [ ] Performance benchmark
 
 See [examples](https://github.com/jjyr/lightio/blob/master/examples).
