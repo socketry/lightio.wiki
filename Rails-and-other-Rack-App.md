@@ -1,0 +1,3 @@
+You can use LightIO with any rack based app frameworks: Rails, Sinatra...
+
+Checkout [Soba](https://github.com/jjyr/soba) Project.
